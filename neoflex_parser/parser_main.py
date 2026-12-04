@@ -10,6 +10,7 @@ from typing import NamedTuple
 
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.webdriver import WebDriver as Chrome
 
 from lib.logging_config import setup_logging
@@ -22,6 +23,10 @@ from neoflex_parser.sitemap import SitemapManager
 from neoflex_parser.storage import PageStorage
 
 logger = logging.getLogger(__name__)
+
+# Путь к локальному ChromeDriver (скачанному вручную).
+# При необходимости измените только эту строку.
+CHROMEDRIVER_PATH = r"C:\Users\Admin\chromedriver-win64\chromedriver.exe"
 
 
 class CrawlStats(NamedTuple):
@@ -38,8 +43,11 @@ def chrome_driver(settings: ParserSettings) -> Iterator[Chrome]:
     Контекстный менеджер: headless Chrome, представляющийся тем же User-Agent,
     под которым проверяется robots.txt. Гарантирует закрытие драйвера.
 
+    Драйвер берётся из локального файла CHROMEDRIVER_PATH, чтобы не зависеть
+    от автоматического скачивания Selenium Manager (которое падало по таймауту).
+
     :param settings: Настройки парсера.
-    :return: Chrome WebDriver в headless-режиме (драйвер подбирает Selenium Manager).
+    :return: Chrome WebDriver в headless-режиме.
     """
     options = Options()
     options.add_argument("--headless=new")
@@ -50,7 +58,9 @@ def chrome_driver(settings: ParserSettings) -> Iterator[Chrome]:
     # Без этого Chrome шлёт свой UA, и правила robots.txt, проверенные для
     # settings.user_agent, формально не относятся к клиенту, который ходит на сайт.
     options.add_argument(f"--user-agent={settings.user_agent}")
-    driver = webdriver.Chrome(options=options)
+
+    service = Service(executable_path=CHROMEDRIVER_PATH)
+    driver = webdriver.Chrome(service=service, options=options)
     try:
         driver.set_page_load_timeout(settings.page_load_timeout)
         yield driver

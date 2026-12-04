@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neoflex RAG Chat</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Neoflex&nbsp;RAG&nbsp;Chat</div>
+    <div class="controls">
+      <span class="session-label" id="session-label"></span>
+      <button id="new-session" class="btn ghost" title="Начать новую сессию">Новая сессия</button>
+      <label style="display: flex; align-items: center; gap: 5px; cursor: pointer; color: var(--muted); font-size: 14px; margin-right: 15px;">
+        <input type="checkbox" id="stream-toggle" checked>
+        Стриминг (SSE)
+      </label>
+    </div>
+  </header>
+
+  <main id="chat" class="chat" aria-live="polite"></main>
+
+  <form id="composer" class="composer" autocomplete="off">
+    <textarea id="input" rows="1" placeholder="Спросите про Neoflex или просто поболтайте… (Enter — отправить, Shift+Enter — перенос строки)" maxlength="4000"></textarea>
+    <button id="send" class="btn primary" type="submit">Отправить</button>
+  </form>
+
+  <script src="/app.js"></script>
+</body>
+</html>

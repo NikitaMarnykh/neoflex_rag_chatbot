@@ -4,6 +4,7 @@ import logging
 import os
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from fastapi.staticfiles import StaticFiles
 from pathlib import Path
 
 from fastapi import FastAPI
@@ -88,5 +89,13 @@ def create_app() -> FastAPI:
     setup_logging(settings.log_level, Path(settings.log_dir) / "app.log")
     app = FastAPI(title="Neoflex RAG Chatbot", lifespan=lifespan)
     app.include_router(router)
+    WEB_DIR = Path(__file__).resolve().parent.parent / "web"
+    print(f"DEBUG: Ищем статику в {WEB_DIR}")
+
+    if WEB_DIR.exists():
+        app.mount("/", StaticFiles(directory=str(WEB_DIR), html=True), name="web")
+        print("DEBUG: Статика успешно подключена!")
+    else:
+        print("DEBUG: ОШИБКА - Папка web не найдена по этому пути!")
     register_error_handlers(app)
     return app
