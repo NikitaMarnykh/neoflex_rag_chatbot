@@ -1,6 +1,7 @@
 """Точка входа парсера Neoflex."""
 
 import logging
+import shutil
 import sys
 import time
 from collections.abc import Iterable, Iterator
@@ -24,10 +25,6 @@ from neoflex_parser.storage import PageStorage
 
 logger = logging.getLogger(__name__)
 
-# Путь к локальному ChromeDriver (скачанному вручную).
-# При необходимости измените только эту строку.
-CHROMEDRIVER_PATH = r"C:\Users\Admin\chromedriver-win64\chromedriver.exe"
-
 
 class CrawlStats(NamedTuple):
     """Итоги обхода."""
@@ -40,26 +37,27 @@ class CrawlStats(NamedTuple):
 @contextmanager
 def chrome_driver(settings: ParserSettings) -> Iterator[Chrome]:
     """
-    Контекстный менеджер: headless Chrome, представляющийся тем же User-Agent,
-    под которым проверяется robots.txt. Гарантирует закрытие драйвера.
+    Запускает Chrome в headless-режиме и закрывает его после обхода.
 
-    Драйвер берётся из локального файла CHROMEDRIVER_PATH, чтобы не зависеть
-    от автоматического скачивания Selenium Manager (которое падало по таймауту).
+    ChromeDriver берётся из PATH, поэтому запуск обходится без загрузки
+    драйвера через Selenium Manager.
 
     :param settings: Настройки парсера.
     :return: Chrome WebDriver в headless-режиме.
     """
+    driver_path = shutil.which("chromedriver")
+    if driver_path is None:
+        raise RuntimeError("ChromeDriver не найден в PATH")
+
     options = Options()
     options.add_argument("--headless=new")
-    # Нужны при запуске в контейнере: без них Chrome не стартует под root
-    # и падает на маленьком /dev/shm.
+    # Флаги для запуска Chrome под root и с ограниченным /dev/shm в контейнере.
     options.add_argument("--no-sandbox")
     options.add_argument("--disable-dev-shm-usage")
-    # Без этого Chrome шлёт свой UA, и правила robots.txt, проверенные для
-    # settings.user_agent, формально не относятся к клиенту, который ходит на сайт.
+    # Используем тот же User-Agent, по которому проверяем robots.txt.
     options.add_argument(f"--user-agent={settings.user_agent}")
 
-    service = Service(executable_path=CHROMEDRIVER_PATH)
+    service = Service(executable_path=driver_path)
     driver = webdriver.Chrome(service=service, options=options)
     try:
         driver.set_page_load_timeout(settings.page_load_timeout)
@@ -86,7 +84,12 @@ def unique_urls(urls: Iterable[str]) -> list[str]:
     return list(unique.values())
 
 
-def parse_page(driver: Chrome, parser_class: type[NeoflexPageParser], url: str, wait_timeout: float) -> str:
+def parse_page(
+    driver: Chrome,
+    parser_class: type[NeoflexPageParser],
+    url: str,
+    wait_timeout: float,
+) -> str:
     """
     Парсит одну страницу.
 
@@ -173,11 +176,18 @@ def run_parse(settings: ParserSettings) -> int:
         if not urls:
             logger.error("Нет URL для обработки")
             return 1
-        logger.info("Загружено URL: %d (уникальных страниц: %d)", len(sitemap_urls), len(urls))
+        logger.info(
+            "Загружено URL: %d (уникальных страниц: %d)",
+            len(sitemap_urls),
+            len(urls),
+        )
 
         storage = PageStorage(settings)
         with chrome_driver(settings) as driver:
-            stats = crawl(urls, robots, storage, driver, wait_timeout=settings.element_wait_timeout)
+            stats = crawl(
+                urls, robots, storage, driver,
+                wait_timeout=settings.element_wait_timeout,
+            )
     finally:
         session.close()
 
