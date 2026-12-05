@@ -1,9 +1,5 @@
 """Парсеры страниц neoflex.ru."""
 
-<<<<<<< HEAD
-
-=======
->>>>>>> 89ba3e2 (feat: добавлен веб-интерфейс чата с поддержкой SSE-стриминга и отображением источников)
 from .main_page import NeoflexMainPageParser
 from .contacts import NeoflexContactsPageParser
 from .projects import NeoflexProjectsPageParser
