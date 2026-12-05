@@ -4,7 +4,7 @@ ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     HF_HOME=/models
 
-# Chromium и драйвер нужны только парсеру; версии из Debian согласованы между собой
+# Chromium и драйвер нужны парсеру. Оба пакета устанавливаются из Debian.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends chromium chromium-driver \
     && rm -rf /var/lib/apt/lists/*
@@ -20,6 +20,7 @@ COPY lib ./lib
 COPY neoflex_parser ./neoflex_parser
 COPY indexer ./indexer
 COPY app ./app
+COPY web ./web
 
 EXPOSE 8000
 CMD ["uvicorn", "app.main:create_app", "--factory", "--host", "0.0.0.0", "--port", "8000"]
