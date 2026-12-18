@@ -1,0 +1,499 @@
+{
+  "corpus_sha256": "1faec17a28d01a41b7fa40cfaaa75d6b373b223012b795be18d219fcd751cb9b",
+  "topics": {
+    "1": {
+      "positive": [
+        "neoflex_ru:0",
+        "neoflex_ru_about_history:25",
+        "neoflex_ru_about_history:38",
+        "neoflex_ru_about_history:64",
+        "neoflex_ru_news_fix_price_vnedril_platformu_neoflex_neon_dlya_sozdaniya_ii_agentov:0",
+        "neoflex_ru_news_ii_platforma_neoflex_neon_voshla_v_reestr_rossiyskogo_programmnogo_obespecheniya:0",
+        "neoflex_ru_news_neoflex_predstavila_podkhod_ot_api_k_ai_i_agentops_platformu_na_fincore_2026:1",
+        "neoflex_ru_news_neoflex_realizoval_protsess_generatsii_sinteticheskikh_dannykh_pri_pomoshchi_algoritmov_generative_a:0",
+        "neoflex_ru_platforms_neoflex_dognauts:0",
+        "neoflex_ru_platforms_neoflex_neon:0",
+        "neoflex_ru_platforms_neoflex_neon:1",
+        "neoflex_ru_projects_sistema_dlya_upravleniya_ocheredyami_na_kassakh:0",
+        "neoflex_ru_projects_vnedrenie_platformy_neoflex_neon_dlya_sozdaniya_ii_agentov:0",
+        "neoflex_ru_publications_neoflex_neon_effektivnoe_upravlenie_ii_agentami_na_urovne_predpriyatiya_statya_dlya_globalcio:0",
+        "neoflex_ru_publications_ot_pilota_k_korporativnoy_ii_srede_kak_vnedryat_ii_agentov_kotorye_prinosyat_rezultaty_biznesu_statya:0",
+        "neoflex_ru_publications_samoe_vremya_reshitsya_na_vnedrenie_mashinnogo_obucheniya:6",
+        "neoflex_ru_services_generative_ai_i_razrabotka_large_language_models:5"
+      ],
+      "negative": [
+        "neoflex_ru_platforms_neoflex_product_catalog:0",
+        "neoflex_ru_projects_analytical_system_fix_price_yandex:2",
+        "neoflex_ru_projects_automation_auto_loans_origination:1",
+        "neoflex_ru_projects_transportation_control_center_for_company_pec:0",
+        "neoflex_ru_projects_tsifrovye_bankovskie_produkty_i_servisy_dlya_msb:0",
+        "neoflex_ru_publications_vazhnaya_tendentsiya_bum_ispolzovaniya_tekhnologiy_kotorye_prinyato_schitat_khaypovymi_v_realnykh_pr:9",
+        "neoflex_ru_services_mlops:0"
+      ],
+      "target": []
+    },
+    "2": {
+      "positive": [
+        "neoflex_ru_about_company:0",
+        "neoflex_ru_about_history:7",
+        "neoflex_ru_about_history:23",
+        "neoflex_ru_about_history:25",
+        "neoflex_ru_about_history:34",
+        "neoflex_ru_about_history:43",
+        "neoflex_ru_about_history:47",
+        "neoflex_ru_about_history:50",
+        "neoflex_ru_about_history:53",
+        "neoflex_ru_news_kompaniya_neofleks_5_dinamichnyh_let_raboty_na_rynke_ituslug_dlya_finansovyh_organizacij:0",
+        "neoflex_ru_news_neofleks_5_let_raboty:0",
+        "neoflex_ru_news_neofleks_formiruet_vneshnij_kadrovyj_rezerv1:0",
+        "neoflex_ru_news_neofleks_na_biznes_zavtrake:3",
+        "neoflex_ru_news_neoflex_i_loginom_obyavili_o_ctrategicheskom_partnerstve:1",
+        "neoflex_ru_news_neoflex_rasshiryaet_ekspertizu_po_razrabotke_it_sistem_dlya_strakhovykh_kompaniy:1",
+        "neoflex_ru_news_neoflex_the_results_of_2013:0",
+        "neoflex_ru_news_neoflex_top_10_tadviser:0",
+        "neoflex_ru_news_v_pyaterke_it_kompanij_rossii:0",
+        "neoflex_ru_news_zao_rajffajzenbank_integracionnuya_arhitektura:5",
+        "neoflex_ru_publications_samoe_vremya_reshitsya_na_vnedrenie_mashinnogo_obucheniya:6",
+        "neoflex_ru_publications_zalog_effektivnosti_roznichnogo_banka:6",
+        "neoflex_ru_services_data_science:1",
+        "neoflex_ru_services_it_audit:3"
+      ],
+      "negative": [
+        "neoflex_ru_about_history:13",
+        "neoflex_ru_publications_neofleks_my_vsegda_ishodim_iz_bizneszadach_zakazchika:2"
+      ],
+      "target": []
+    },
+    "3": {
+      "positive": [
+        "neoflex_ru_about_history:4",
+        "neoflex_ru_about_history:7",
+        "neoflex_ru_about_history:8",
+        "neoflex_ru_about_history:9",
+        "neoflex_ru_about_history:10",
+        "neoflex_ru_about_history:16",
+        "neoflex_ru_about_history:34",
+        "neoflex_ru_news_inostrannyue_abs_v_rossii:0",
+        "neoflex_ru_news_neoflex_10_years:3",
+        "neoflex_ru_news_neoflex_finds_talents:2",
+        "neoflex_ru_news_o_vnedrenii_hraniliw_dannyh:0",
+        "neoflex_ru_projects_analytical_system_fix_price_yandex:1",
+        "neoflex_ru_projects_analytical_system_fix_price_yandex:2",
+        "neoflex_ru_projects_automation_auto_loans_origination:1",
+        "neoflex_ru_projects_automation_of_mandatory_reporting_for_bnp_paribas_bank:1",
+        "neoflex_ru_projects_automation_regulatory_reporting_on_base_neoflex_re:0",
+        "neoflex_ru_projects_automation_regulatory_reporting_on_base_neoflex_re:1",
+        "neoflex_ru_projects_servis_avtomaticheskogo_opoveshcheniya_klientov:2",
+        "neoflex_ru_projects_sistema_dlya_upravleniya_ocheredyami_na_kassakh:0",
+        "neoflex_ru_projects_spb_bank_neoflex_msa_platform:2",
+        "neoflex_ru_projects_transportation_control_center_for_company_pec:0",
+        "neoflex_ru_projects_transportation_control_center_for_company_pec:2",
+        "neoflex_ru_projects_tsifrovye_bankovskie_produkty_i_servisy_dlya_msb:0",
+        "neoflex_ru_projects_vnedrenie_platformy_neoflex_neon_dlya_sozdaniya_ii_agentov:0",
+        "neoflex_ru_publications_integracionnoe_reshenie_neofleks_dlya_kreditnoj_fabriki_sberbanka_rossii:0",
+        "neoflex_ru_publications_integracionnoe_reshenie_neofleks_dlya_kreditnoj_fabriki_sberbanka_rossii:2",
+        "neoflex_ru_publications_komponentnost_otkrytost_gibkost_tri_kita_sistemy_neoflex_frontoffice:2",
+        "neoflex_ru_publications_oleg_baranov_gotovye_resheniya_ekonomicheskij_effekt_v_szhatye_sroki_za_eto_golosuet_segodnya_biznes:11"
+      ],
+      "negative": [
+        "neoflex_ru_news_ekaterina_postoyuk_produkty_neoflex_adapters_pozvolyayut_podklyuchit_bank_k_bolee_chem_50_gosudarstvennym_vedomstvam1:3",
+        "neoflex_ru_news_neoflex_rasshiryaet_ekspertizu_po_razrabotke_it_sistem_dlya_strakhovykh_kompaniy:1",
+        "neoflex_ru_publications_soa_kak_produkt:2"
+      ],
+      "target": []
+    },
+    "4": {
+      "positive": [
+        "neoflex_ru_about_history:1",
+        "neoflex_ru_about_history:49",
+        "neoflex_ru_about_history:63",
+        "neoflex_ru_news_bolee_200_sotrudnikov_neofleks:0",
+        "neoflex_ru_news_kompaniya_neofleks_5_dinamichnyh_let_raboty_na_rynke_ituslug_dlya_finansovyh_organizacij:1",
+        "neoflex_ru_news_kompaniya_neofleks_otmetila_5_letnij_yubilej:0",
+        "neoflex_ru_news_neofleks_5_let_raboty:1",
+        "neoflex_ru_news_neofleks_na_biznes_zavtrake:3",
+        "neoflex_ru_news_neoflex_top_10_tadviser:0",
+        "neoflex_ru_news_soa_resheniya_finansovyi_sektor:2",
+        "neoflex_ru_news_zao_rajffajzenbank_integracionnuya_arhitektura:5",
+        "neoflex_ru_projects_analytical_system_fix_price_yandex:1",
+        "neoflex_ru_projects_analytical_system_fix_price_yandex:2",
+        "neoflex_ru_projects_automation_auto_loans_origination:1",
+        "neoflex_ru_projects_automation_regulatory_reporting_on_base_neoflex_re:1",
+        "neoflex_ru_projects_automation_the_process_of_assets_valuation_at_amortized_cost_for_ifrs_9_in_rosbank:1",
+        "neoflex_ru_projects_finastra_fusion_risk_for_alfa_bank:1",
+        "neoflex_ru_projects_integration_solution_for_ikano_msa_platform:1",
+        "neoflex_ru_projects_kompleksnyy_it_audit_omnikanalnoy_mikroservisnoy_platformy:1",
+        "neoflex_ru_projects_security_operation_center_for_bank_otkritie:1",
+        "neoflex_ru_projects_servis_avtomaticheskogo_opoveshcheniya_klientov:2",
+        "neoflex_ru_projects_spb_bank_neoflex_msa_platform:2",
+        "neoflex_ru_projects_transportation_control_center_for_company_pec:0",
+        "neoflex_ru_projects_transportation_control_center_for_company_pec:2",
+        "neoflex_ru_projects_tsifrovye_bankovskie_produkty_i_servisy_dlya_msb:0",
+        "neoflex_ru_projects_vnedrenie_platformy_neoflex_neon_dlya_sozdaniya_ii_agentov:0",
+        "neoflex_ru_publications_kompaniya_neofleks_otmetila_5_letnij_yubilej:0"
+      ],
+      "negative": [
+        "neoflex_ru_about_company:0",
+        "neoflex_ru_about_history:3",
+        "neoflex_ru_about_history:40",
+        "neoflex_ru_news_neoflex_2020:2",
+        "neoflex_ru_news_neoflex_voshel_v_top_10_reytinga_market_cnews_zakaznaya_razrabotka_po_2023:0",
+        "neoflex_ru_publications_zalog_effektivnosti_roznichnogo_banka:6",
+        "neoflex_ru_services_oblachnaya_infrastruktura_i_cloud_native_arkhitektura:8"
+      ],
+      "target": []
+    },
+    "5": {
+      "positive": [
+        "neoflex_ru_about_history:50"
+      ],
+      "negative": [
+        "neoflex_ru_about_history:10",
+        "neoflex_ru_about_history:11",
+        "neoflex_ru_about_history:13",
+        "neoflex_ru_about_history:17",
+        "neoflex_ru_about_history:36",
+        "neoflex_ru_about_history:41",
+        "neoflex_ru_about_history:43",
+        "neoflex_ru_about_history:47",
+        "neoflex_ru_about_history:53",
+        "neoflex_ru_about_history:55",
+        "neoflex_ru_about_history:58",
+        "neoflex_ru_about_history:59",
+        "neoflex_ru_about_history:63",
+        "neoflex_ru_about_history:64",
+        "neoflex_ru_news_neoflex_2020:0",
+        "neoflex_ru_news_neoflex_2020:1",
+        "neoflex_ru_news_neoflex_analyst_days:0",
+        "neoflex_ru_news_neoflex_cnews_fast:0",
+        "neoflex_ru_news_neoflex_digital_oil_gas_2022:0",
+        "neoflex_ru_news_neoflex_finnext_2021:0",
+        "neoflex_ru_news_neoflex_stal_uchastnikom_festivalya_internet_tekhnologiy_rif_2022:0",
+        "neoflex_ru_news_neoflex_top_10_tadviser:0",
+        "neoflex_ru_publications_comments_for_comnews_anton_sparinapti:1",
+        "neoflex_ru_publications_oleg_baranov_my_po_prezhnemu_delaem_mnogo_proektov_v_oblasti_integracii_prilozhenij_i_postroeniya_hraniliw_dannyh_no_vse_bol_she:7"
+      ],
+      "target": []
+    },
+    "6": {
+      "positive": [
+        "neoflex_ru_news_kompaniya_neofleks_spetsialnyy_partner_ezhegodnogo_foruma_fincore:1",
+        "neoflex_ru_news_national_clearing_center_automated_regulatory_reporting:2",
+        "neoflex_ru_news_natsionalnyy_kliringovyy_tsentr_avtomatiziroval_postroenie_obyazatelnoy_otchetnosti_s_pomoshchyu_nov:0",
+        "neoflex_ru_projects_automation_of_statutory_and_tax_reporting_for_the_national_clearing_center:0",
+        "neoflex_ru_projects_automation_of_statutory_and_tax_reporting_for_the_national_clearing_center:2",
+        "neoflex_ru_projects_automation_regulatory_reporting_on_base_neoflex_re:0",
+        "neoflex_ru_projects_automation_regulatory_reporting_on_base_neoflex_re:2"
+      ],
+      "negative": [
+        "neoflex_ru_news_cnews_itstrategiya_2014:3",
+        "neoflex_ru_news_kak_realizovat_nalogovyy_portal_i_raschet_nalogovykh_registrov_v_neoflex_reportinq_big_data_edition:0",
+        "neoflex_ru_news_national_clearing_center_automated_regulatory_reporting:0",
+        "neoflex_ru_news_neofleks_uspeshno_realizuet_devops_podkhod:1",
+        "neoflex_ru_news_neoflex_126_127_formy_otchetnosti:1",
+        "neoflex_ru_news_neoflex_unicredit_fns:0",
+        "neoflex_ru_news_neoflex_webinar_esia_fns:2",
+        "neoflex_ru_news_produkt_neoflex_reporting:2",
+        "neoflex_ru_news_tax_monitoring_neoflex_reporting:0",
+        "neoflex_ru_platforms_neoflex_reporting:1",
+        "neoflex_ru_projects_finastra_fusion_risk_for_alfa_bank:1",
+        "neoflex_ru_publications_nadezhda_kalashnikova_rasskazala_v_intervyu_nbj_kak_organizovana_v_neofleks_udalennaya_rabota_raspre:4"
+      ],
+      "target": []
+    },
+    "7": {
+      "positive": [
+        "neoflex_ru_contacts:0",
+        "neoflex_ru_contacts:1",
+        "neoflex_ru_contacts:2",
+        "neoflex_ru_contacts:3",
+        "neoflex_ru_contacts:4",
+        "neoflex_ru_contacts:5",
+        "neoflex_ru_contacts:6",
+        "neoflex_ru_contacts:7"
+      ],
+      "negative": [
+        "neoflex_ru_about_career:0",
+        "neoflex_ru_about_career:1",
+        "neoflex_ru_news_neofleks_na_biznes_zavtrake:3",
+        "neoflex_ru_news_neoflex_2020:2",
+        "neoflex_ru_news_neoflex_v_novyom_ofise:0",
+        "neoflex_ru_news_nomer_telefona_8_495_9842514:0",
+        "neoflex_ru_news_uchebnyy_tsentr_neofleks_rasshiryaet_granitsy:2",
+        "neoflex_ru_news_zao_rajffajzenbank_integracionnuya_arhitektura:5",
+        "neoflex_ru_publications_banki_podtalkivayut_it_postavwikov_k_sovershenstvu:5"
+      ],
+      "target": [
+        "neoflex_ru_contacts:0",
+        "neoflex_ru_contacts:1",
+        "neoflex_ru_contacts:2",
+        "neoflex_ru_contacts:3",
+        "neoflex_ru_contacts:4",
+        "neoflex_ru_contacts:5",
+        "neoflex_ru_contacts:6",
+        "neoflex_ru_contacts:7"
+      ]
+    },
+    "8": {
+      "positive": [
+        "neoflex_ru_about_career:1"
+      ],
+      "negative": [
+        "neoflex_ru_about_career:0",
+        "neoflex_ru_contacts:0",
+        "neoflex_ru_contacts:1",
+        "neoflex_ru_contacts:2",
+        "neoflex_ru_contacts:3",
+        "neoflex_ru_contacts:4",
+        "neoflex_ru_contacts:5",
+        "neoflex_ru_contacts:6",
+        "neoflex_ru_contacts:7",
+        "neoflex_ru_news_avtomatizirovannaya_otchetnost_po_forme_0409120_dannye_o_riske_kontsentratsii_s_pomoshchyu_neoflex_r:1",
+        "neoflex_ru_news_neoflex_finds_talents:2",
+        "neoflex_ru_news_neoflex_v_novyom_ofise:0",
+        "neoflex_ru_news_neoflex_webinar_esia_fns:2",
+        "neoflex_ru_news_oleg_baranov_vo_vzaimootnosheniyah_s_klientami_cenen_element_vzaimnogo_doveriya:2",
+        "neoflex_ru_news_v_neofleks_startovala_programma_podgotovki_molodyh_specialistov1:1",
+        "neoflex_ru_platforms_neoflex_product_catalog:2",
+        "neoflex_ru_services_generative_ai_i_razrabotka_large_language_models:6",
+        "neoflex_ru_services_generative_ai_i_razrabotka_large_language_models:8",
+        "neoflex_ru_services_it_audit:1"
+      ],
+      "target": []
+    },
+    "9": {
+      "positive": [
+        "neoflex_ru_news_mediascope_neoflex_data_science:0",
+        "neoflex_ru_projects_data_science_platform_for_mediascope:0",
+        "neoflex_ru_projects_data_science_platform_for_mediascope:2",
+        "neoflex_ru_projects_mlops_platform_for_otkritie:0",
+        "neoflex_ru_projects_mlops_platform_for_otkritie:2"
+      ],
+      "negative": [
+        "neoflex_ru_news_inostrannyue_abs_v_rossii:0",
+        "neoflex_ru_news_kak_postroit_mlops_konveyer_dlya_cv_proekta_v_oblake:0",
+        "neoflex_ru_news_kak_povysit_effektivnost_biznesa_za_schet_postroeniya_mlops_infrastruktury_na_baze_neoflex_dognauts:0",
+        "neoflex_ru_news_kompaniya_neoflex_predstavila_mlops_reshenie_neoflex_dognauts_i_rasskazala_kak_snizit_biznes_zatraty:0",
+        "neoflex_ru_news_neofleks_na_retail_finance:1",
+        "neoflex_ru_news_neoflex_digital_oil_gas_2022:1",
+        "neoflex_ru_news_neoflex_mlops_platform:0",
+        "neoflex_ru_news_neoflex_mlops_platform:1",
+        "neoflex_ru_news_neoflex_predstavil_na_fincore_23_mlops_i_noops_kubernetes_platformy:0",
+        "neoflex_ru_news_neoflex_predstavil_platformu_dognauts_dlya_polnogo_tsikla_razrabotki_i_ekspluatatsii_ml_modeley:0",
+        "neoflex_ru_news_neoflex_realizoval_llmops_protsessy_na_platforme_neoflex_dognauts:0",
+        "neoflex_ru_news_soa_resheniya_finansovyi_sektor:2",
+        "neoflex_ru_projects_analytical_system_fix_price_yandex:1",
+        "neoflex_ru_projects_automation_auto_loans_origination:1",
+        "neoflex_ru_projects_automation_regulatory_reporting_on_base_neoflex_re:2",
+        "neoflex_ru_projects_integration_solution_for_ikano_msa_platform:0",
+        "neoflex_ru_projects_kyc_solution_for_sdm_bank:0",
+        "neoflex_ru_projects_servis_avtomaticheskogo_opoveshcheniya_klientov:2",
+        "neoflex_ru_projects_sistema_dlya_upravleniya_ocheredyami_na_kassakh:1",
+        "neoflex_ru_projects_sistema_dlya_upravleniya_ocheredyami_na_kassakh:2",
+        "neoflex_ru_projects_spb_bank_neoflex_msa_platform:1",
+        "neoflex_ru_projects_spb_bank_neoflex_msa_platform:2",
+        "neoflex_ru_projects_transportation_control_center_for_company_pec:0",
+        "neoflex_ru_projects_tsifrovye_bankovskie_produkty_i_servisy_dlya_msb:0",
+        "neoflex_ru_publications_mlops_platforma_dognauts_dlya_razrabotki_i_ekspluatatsii_ml_modeley_chast_1_predystoriya_sozdaniya:0",
+        "neoflex_ru_services_generative_ai_i_razrabotka_large_language_models:8",
+        "neoflex_ru_services_mlops:0"
+      ],
+      "target": []
+    },
+    "10": {
+      "positive": [
+        "neoflex_ru_about_partners:0",
+        "neoflex_ru_about_partners:1",
+        "neoflex_ru_about_partners:2",
+        "neoflex_ru_about_partners:3",
+        "neoflex_ru_about_partners:4"
+      ],
+      "negative": [
+        "neoflex_ru_about_customers:0",
+        "neoflex_ru_about_history:4",
+        "neoflex_ru_about_history:11",
+        "neoflex_ru_about_history:54",
+        "neoflex_ru_about_history:55",
+        "neoflex_ru_about_history:60",
+        "neoflex_ru_about_history:64",
+        "neoflex_ru_industries_industry:1",
+        "neoflex_ru_industries_industry:2",
+        "neoflex_ru_news_kompaniya_neofleks_v_chisle_luchshih_biznes_partnerov_ibm:0",
+        "neoflex_ru_news_neofleks_na_biznes_zavtrake:3",
+        "neoflex_ru_news_neofleks_v_pyatyj_raz_stanovitsya_laureatom_ibm_top_100_business_partner_awards:2",
+        "neoflex_ru_news_neofleks_vstupila_v_russoft:0",
+        "neoflex_ru_news_neoflex_10_years:0",
+        "neoflex_ru_news_neoflex_reporting_oracle_exadata_database_machine:4",
+        "neoflex_ru_publications_neofleks_my_vsegda_ishodim_iz_bizneszadach_zakazchika:7",
+        "neoflex_ru_publications_neofleks_my_vsegda_ishodim_iz_bizneszadach_zakazchika:12",
+        "neoflex_ru_publications_oleg_baranov_my_po_prezhnemu_delaem_mnogo_proektov_v_oblasti_integracii_prilozhenij_i_postroeniya_hraniliw_dannyh_no_vse_bol_she:6",
+        "neoflex_ru_services_oblachnaya_infrastruktura_i_cloud_native_arkhitektura:8"
+      ],
+      "target": [
+        "neoflex_ru_about_partners:0",
+        "neoflex_ru_about_partners:1",
+        "neoflex_ru_about_partners:2",
+        "neoflex_ru_about_partners:3",
+        "neoflex_ru_about_partners:4"
+      ]
+    },
+    "11": {
+      "positive": [
+        "neoflex_ru_contacts:3"
+      ],
+      "negative": [
+        "neoflex_ru_about_career:0",
+        "neoflex_ru_about_career:1",
+        "neoflex_ru_contacts:0",
+        "neoflex_ru_contacts:1",
+        "neoflex_ru_contacts:2",
+        "neoflex_ru_contacts:4",
+        "neoflex_ru_contacts:5",
+        "neoflex_ru_contacts:6",
+        "neoflex_ru_contacts:7",
+        "neoflex_ru_news_kak_uyti_ot_monolita_v_korporativnoy_servisnoy_shine:0",
+        "neoflex_ru_news_neofleks_budet_razvivat_kadrovyy_rezerv_it_spetsialistov_sovmestno_s_vgtu:0",
+        "neoflex_ru_news_neofleks_budet_razvivat_kadrovyy_rezerv_it_spetsialistov_sovmestno_s_vgtu:1",
+        "neoflex_ru_news_neofleks_razvivaet_regionalnuyu_set:0",
+        "neoflex_ru_news_neoflex_2020:2",
+        "neoflex_ru_news_neoflex_stal_uchastnikom_festivalya_internet_tekhnologiy_rif_2022:0",
+        "neoflex_ru_news_uchebnyy_tsentr_neofleks_rasshiryaet_granitsy:1",
+        "neoflex_ru_news_uchebnyy_tsentr_neofleks_rasshiryaet_granitsy:2",
+        "neoflex_ru_publications_iot_istina_gde_to_ryadom:0",
+        "neoflex_ru_publications_kreditnaya_fabrika_intedrazia_v_mashtabax_sberbanka:5",
+        "neoflex_ru_publications_neofleks_my_vsegda_ishodim_iz_bizneszadach_zakazchika:10"
+      ],
+      "target": []
+    },
+    "12": {
+      "positive": [
+        "neoflex_ru_contacts:6"
+      ],
+      "negative": [
+        "neoflex_ru_about_career:0",
+        "neoflex_ru_about_career:1",
+        "neoflex_ru_about_history:47",
+        "neoflex_ru_contacts:0",
+        "neoflex_ru_contacts:1",
+        "neoflex_ru_contacts:2",
+        "neoflex_ru_contacts:3",
+        "neoflex_ru_contacts:4",
+        "neoflex_ru_contacts:5",
+        "neoflex_ru_contacts:7",
+        "neoflex_ru_news_hackaton_saratov_neoflex:0",
+        "neoflex_ru_news_neoflex_finds_talents:2",
+        "neoflex_ru_news_neoflex_i_sber_usilivayut_genai_partnyerstvo_v_povolzhe:1",
+        "neoflex_ru_platforms_neoflex_product_catalog:2",
+        "neoflex_ru_publications_integracionnoe_reshenie_neofleks_dlya_kreditnoj_fabriki_sberbanka_rossii:1",
+        "neoflex_ru_publications_kak_zhit_dalshe_ili_chto_nuzhno_sovremennomu_soc_v_novykh_realiyakh_statya:0",
+        "neoflex_ru_publications_kreditnaya_fabrika_intedrazia_v_mashtabax_sberbanka:5",
+        "neoflex_ru_publications_oleg_baranov_pravila_igry:7"
+      ],
+      "target": []
+    },
+    "13": {
+      "positive": [
+        "neoflex_ru_contacts:5"
+      ],
+      "negative": [
+        "neoflex_ru_about_career:0",
+        "neoflex_ru_about_career:1",
+        "neoflex_ru_about_history:47",
+        "neoflex_ru_contacts:0",
+        "neoflex_ru_contacts:1",
+        "neoflex_ru_contacts:2",
+        "neoflex_ru_contacts:3",
+        "neoflex_ru_contacts:4",
+        "neoflex_ru_contacts:6",
+        "neoflex_ru_contacts:7",
+        "neoflex_ru_news_neoflex_2020:2",
+        "neoflex_ru_news_neoflex_finds_talents:2",
+        "neoflex_ru_news_nomer_telefona_8_495_9842514:0",
+        "neoflex_ru_news_uchebnyy_tsentr_neofleks_rasshiryaet_granitsy:1",
+        "neoflex_ru_news_yandex_cloud_otkryl_dveri_tsod_vladimir_dlya_zakazchikov_neoflex:0",
+        "neoflex_ru_publications_oleg_baranov_pravila_igry:0"
+      ],
+      "target": []
+    },
+    "14": {
+      "positive": [
+        "neoflex_ru_about_history:11",
+        "neoflex_ru_news_neoflex_the_results_of_2013:0"
+      ],
+      "negative": [
+        "neoflex_ru_about_history:0",
+        "neoflex_ru_about_history:5",
+        "neoflex_ru_about_history:7",
+        "neoflex_ru_about_history:12",
+        "neoflex_ru_about_history:13",
+        "neoflex_ru_about_history:14",
+        "neoflex_ru_about_history:20",
+        "neoflex_ru_about_history:28",
+        "neoflex_ru_about_history:36",
+        "neoflex_ru_about_history:41",
+        "neoflex_ru_about_history:43",
+        "neoflex_ru_about_history:47",
+        "neoflex_ru_about_history:50",
+        "neoflex_ru_about_history:53",
+        "neoflex_ru_about_history:55",
+        "neoflex_ru_about_history:57",
+        "neoflex_ru_about_history:58",
+        "neoflex_ru_news_itogi_konferencii_neoflexday_2014:0",
+        "neoflex_ru_news_na_konferencii_neoflexday_2013_bolee_200_predstavitelej_bankovskogo_soobwestva_oznakomilis_s_poslednimi_novostyami_i_dostizheniy1:0",
+        "neoflex_ru_news_neoflex_the_results_of_2013:2",
+        "neoflex_ru_news_oleg_baranov_my_uzhe_neskol_ko_let_posledovatel_no_dvizhemsya_po_puti_sozdaniya_kompleksnyh_reshenij_obespechivayuwih_avtomatiza:0",
+        "neoflex_ru_news_otkryta_registraciya_na_konferenciyu_neoflexday_2013_ot_avtomatizacii_prodazh_bankovskih_produktov_k_upravleniyu_korporativnymi:0",
+        "neoflex_ru_news_otkryta_registraciya_na_konferenciyu_neoflexday_2013_ot_avtomatizacii_prodazh_bankovskih_produktov_k_upravleniyu_korporativnymi:1",
+        "neoflex_ru_news_ra_expert:0",
+        "neoflex_ru_news_upravlenie_problemnymi_kreditami_2014:0",
+        "neoflex_ru_publications_arhitektura_soa2007:0",
+        "neoflex_ru_publications_elena_lukutina_interview_cnews:1",
+        "neoflex_ru_publications_it_v_finansovom_sektore_kakie_itzadachi_stoyat_pered_bankami_v_novyh_ekonomicheskih_usloviyah:0",
+        "neoflex_ru_publications_podklyuchenie_k_smev_obyazannost_ili_vozmozhnost:0",
+        "neoflex_ru_publications_prognoz_pogody_v_banke2014_yasno:0",
+        "neoflex_ru_publications_prognoz_pogody_v_banke2014_yasno:2",
+        "neoflex_ru_publications_vasily_kuzmin_bi_system:0"
+      ],
+      "target": []
+    },
+    "15": {
+      "positive": [
+        "neoflex_ru_platforms_neoflex_dognauts:1",
+        "neoflex_ru_platforms_neoflex_dognauts:4"
+      ],
+      "negative": [
+        "neoflex_ru:0",
+        "neoflex_ru_industries_finance:10",
+        "neoflex_ru_news_neoflex_predstavil_na_fincore_23_mlops_i_noops_kubernetes_platformy:0",
+        "neoflex_ru_news_neoflex_predstavil_platformu_dognauts_dlya_polnogo_tsikla_razrabotki_i_ekspluatatsii_ml_modeley:0",
+        "neoflex_ru_news_neoflex_predstavil_universalnuyu_infrastrukturu_dlya_ml_modeley_na_baze_neoflex_dognauts:0",
+        "neoflex_ru_news_neoflex_predstavil_universalnuyu_infrastrukturu_dlya_ml_modeley_na_baze_neoflex_dognauts:1",
+        "neoflex_ru_news_platforma_neoflex_dognauts_dlya_upravleniya_zhiznennym_tsiklom_ml_modeley_vklyuchena_v_reestr_rossiy:0",
+        "neoflex_ru_platforms_neoflex_dognauts:0",
+        "neoflex_ru_platforms_neoflex_dognauts:2",
+        "neoflex_ru_platforms_neoflex_dognauts:3",
+        "neoflex_ru_platforms_neoflex_dognauts:6",
+        "neoflex_ru_platforms_neoflex_dognauts:9",
+        "neoflex_ru_platforms_neoflex_dognauts:13",
+        "neoflex_ru_platforms_neoflex_neon:0",
+        "neoflex_ru_platforms_neoflex_neon:1",
+        "neoflex_ru_platforms_neoflex_product_catalog:1",
+        "neoflex_ru_platforms_neoflex_product_catalog:2",
+        "neoflex_ru_platforms_neoflex_product_catalog:3",
+        "neoflex_ru_platforms_neoflex_product_catalog:4",
+        "neoflex_ru_platforms_neoflex_reporting:0",
+        "neoflex_ru_platforms_neoflex_reporting:1",
+        "neoflex_ru_platforms_neoflex_reporting:3",
+        "neoflex_ru_platforms_neomsa:0",
+        "neoflex_ru_projects_mlops_platform_for_otkritie:1",
+        "neoflex_ru_publications_banki_podtalkivayut_it_postavwikov_k_sovershenstvu:5",
+        "neoflex_ru_publications_kreditnaya_fabrika_intedrazia_v_mashtabax_sberbanka:5",
+        "neoflex_ru_publications_neoflex_frontoffice_rost_biznesa_i_povyshenie_e_ffektivnosti:7",
+        "neoflex_ru_publications_neoflex_msa_platform_vidimaya_i_podvodnaya_chasti_aysberga:2",
+        "neoflex_ru_publications_oleg_baranov_pravila_igry:2",
+        "neoflex_ru_publications_rynok_zakaznoy_razrabotki_po_trendy_i_novye_zaprosy_biznesa_kommentariy_svetlany_markovoy_dlya_tadvi:0"
+      ],
+      "target": []
+    }
+  }
+}

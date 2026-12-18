@@ -1,0 +1,4 @@
+/results/*
+!/results/ranking.json
+!/results/summary.csv
+__pycache__/
